@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Парообразование и конденсация</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Tailwind config for neon effects -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          boxShadow: {
+            neon: '0 0 10px theme("colors.cyan.400"), 0 0 20px theme("colors.cyan.400")',
+            neonPink: '0 0 10px theme("colors.pink.400"), 0 0 20px theme("colors.pink.400")',
+            neonGreen: '0 0 10px theme("colors.green.400"), 0 0 20px theme("colors.green.400")',
+          },
+          textShadow: {
+            neon: '0 0 5px theme("colors.cyan.400"), 0 0 10px theme("colors.cyan.400")',
+            neonPink: '0 0 5px theme("colors.pink.400"), 0 0 10px theme("colors.pink.400")',
+          }
+        }
+      }
+    }
+  </script>
+  <style type="text/tailwindcss">
+    @layer utilities {
+      .text-shadow-neon {
+        text-shadow: 0 0 5px #00ffff, 0 0 10px #00ffff;
+      }
+      .text-shadow-pink {
+        text-shadow: 0 0 5px #ff00ff, 0 0 10px #ff00ff;
+      }
+    }
+  </style>
+  <!-- MathJax -->
+  <script>
+    MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] },
+      svg: { fontCache: 'global' }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="bg-gray-900 text-white min-h-screen p-4 md:p-8 font-sans">
+  <div class="max-w-4xl mx-auto">
+    <!-- Header -->
+    <header class="text-center mb-10">
+      <h1 class="text-3xl md:text-5xl font-bold text-cyan-400 text-shadow-neon mb-4">
+        Парообразование и конденсация
+      </h1>
+      <p class="text-gray-300">Конспект урока по физике</p>
+    </header>
+
+    <!-- Expected Outcome -->
+    <section class="mb-10 p-5 rounded-xl bg-gray-800 border border-cyan-500 shadow-neon">
+      <h2 class="text-xl font-bold text-cyan-300 mb-3">Ожидаемый результат</h2>
+      <ul class="list-disc pl-5 space-y-1 text-gray-200">
+        <li>Объяснить переход вещества из жидкого состояния в газообразное и обратно;</li>
+        <li>Различать процессы парообразования и конденсации;</li>
+        <li>Объяснять, от чего зависит интенсивность испарения и процесс конденсации водяного пара.</li>
+      </ul>
+    </section>
+
+    <!-- Main Content -->
+    <main class="space-y-8">
+      <!-- I. Пар и газ -->
+      <section class="p-5 rounded-xl bg-gray-800 border border-cyan-500">
+        <h2 class="text-2xl font-bold text-cyan-300 mb-3">I. Пар и газ. Парообразование</h2>
+        <p class="mb-3">Пар — это газообразное состояние вещества. Пар отличается от газа тем, что при понижении атмосферного давления его можно превратить в жидкость охлаждением. Превратить газ в жидкость простым охлаждением невозможно, кроме тех случаев, когда газ — это пар (например, водяной пар, эфир, спирт и т. д.).</p>
+        <p><strong>Парообразование</strong> — это явление превращения жидкости в пар.</p>
+        <p>Существует два способа парообразования: <strong>испарение</strong> и <strong>кипение</strong>.</p>
+      </section>
+
+      <!-- II. Испарение -->
+      <section class="p-5 rounded-xl bg-gray-800 border border-pink-500">
+        <h2 class="text-2xl font-bold text-pink-300 mb-3">II. Испарение</h2>
+        <p>При испарении пар образуется только с поверхности жидкости.</p>
+        <p><strong>Испарение</strong> — это парообразование, происходящее с поверхности жидкости.</p>
+        <p>Скорость испарения зависит от:</p>
+        <ul class="list-disc pl-5 mb-3">
+          <li>температуры,</li>
+          <li>площади поверхности жидкости,</li>
+          <li>наличия ветра (движения воздуха над поверхностью жидкости).</li>
+        </ul>
+        <p>Испарение происходит при любой температуре. Например, в морозные дни белье на морозе может замерзать, но потом всё равно высыхает — это испарение льда.</p>
+        <p><strong>Сублимация</strong> — процесс перехода вещества из твердого состояния в газообразное, минуя жидкое (например, сухой лёд → CO₂ газ).</p>
+        <div class="mt-3 p-3 bg-gray-700 rounded border-l-4 border-cyan-400">
+          💡 <strong>Запомните:</strong> при испарении внутренняя энергия жидкости уменьшается, если приток энергии снаружи не восполняет её.
+        </div>
+      </section>
+
+      <!-- III. Изменение температуры -->
+      <section class="p-5 rounded-xl bg-gray-800 border border-green-500">
+        <h2 class="text-2xl font-bold text-green-300 mb-3">III. Изменение температуры и внутренней энергии жидкости при испарении</h2>
+        <p>С точки зрения молекулярно-кинетической теории, испарение — это процесс, при котором отдельные молекулы жидкости покидают её поверхность. Кинетическая энергия этих молекул превышает энергию взаимного притяжения, поэтому они вылетают наружу.</p>
+        <p>При этом средняя энергия оставшихся молекул уменьшается, а вместе с ней и температура жидкости. Таким образом, испарение сопровождается охлаждением.</p>
+        <p><strong>Пример:</strong> пот испаряется с поверхности кожи, охлаждая тело человека. В жаркие дни это помогает регулировать температуру тела.</p>
+      </section>
+
+      <!-- IV. Конденсация -->
+      <section class="p-5 rounded-xl bg-gray-800 border border-purple-500">
+        <h2 class="text-2xl font-bold text-purple-300 mb-3">IV. Конденсация</h2>
+        <p>В результате теплообмена с холодными телами пар превращается в жидкость.</p>
+        <p class="font-semibold">🔹 Процесс превращения пара в жидкость называется <strong>конденсацией</strong>.</p>
+        <p><strong>Примеры:</strong> утренняя роса, запотевшие окна, туман.</p>
+        <p>Переход вещества из газообразного состояния в жидкое всегда сопровождается <strong>выделением теплоты</strong>.</p>
+        <div class="mt-3 p-3 bg-gray-700 rounded border-l-4 border-pink-400">
+          ⚠️ <strong>Обратите внимание:</strong> при испарении происходит парообразование с поверхности жидкости, а при конденсации — наоборот, пар превращается в жидкость.
+        </div>
+      </section>
+
+      <!-- V. Насыщенные и ненасыщенные пары -->
+      <section class="p-5 rounded-xl bg-gray-800 border border-yellow-500">
+        <h2 class="text-2xl font-bold text-yellow-300 mb-3">V. Насыщенные и ненасыщенные пары</h2>
+        <p>В открытом сосуде испарение преобладает над конденсацией. Молекулы пара заполняют весь объём и равномерно распределяются в воздухе.</p>
+        <p>В закрытом сосуде наступает состояние, при котором количество молекул, возвращающихся в жидкость, равно количеству испаряющихся. Это — <strong>динамическое равновесие</strong>, а пар — <strong>насыщенный</strong>.</p>
+        <p class="font-semibold">🧪 Насыщенный пар</strong> — это пар, находящийся в динамическом равновесии со своей жидкостью.</p>
+        <p>Если пар не находится в равновесии со своей жидкостью, его называют <strong>ненасыщенным</strong>.</p>
+
+        <h3 class="text-lg font-bold mt-4 mb-2 text-yellow-200">Давление насыщенного пара при 20 °C</h3>
+        <table class="w-full border-collapse border border-gray-600">
+          <thead>
+            <tr class="bg-gray-700">
+              <th class="border border-gray-600 p-2">Вещество</th>
+              <th class="border border-gray-600 p-2">Давление насыщенного пара (кПа)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="border border-gray-600 p-2">ртуть</td><td class="border border-gray-600 p-2">0,0002</td></tr>
+            <tr><td class="border border-gray-600 p-2">вода</td><td class="border border-gray-600 p-2">2,3</td></tr>
+            <tr><td class="border border-gray-600 p-2">спирт</td><td class="border border-gray-600 p-2">5,9</td></tr>
+            <tr><td class="border border-gray-600 p-2">эфир</td><td class="border border-gray-600 p-2">60</td></tr>
+            <tr><td class="border border-gray-600 p-2">ацетон</td><td class="border border-gray-600 p-2">57</td></tr>
+          </tbody>
+        </table>
+        <p class="mt-3"><strong>📘 Задание:</strong> используя таблицу, определите, какое вещество является наиболее летучим.</p>
+        <p class="font-semibold text-green-300">Ответ: эфир (60 кПа — наибольшее давление насыщенного пара → наиболее летучий).</p>
+      </section>
+    </main>
+
+    <!-- Control Questions -->
+    <section class="mt-12 p-5 rounded-xl bg-gray-800 border border-red-500 shadow-neonPink">
+      <h2 class="text-2xl font-bold text-red-300 mb-4 text-shadow-pink">Контрольные вопросы и ответы</h2>
+      <div class="space-y-4">
+        <div>
+          <p class="font-semibold">1. Какой процесс называется парообразованием? Чем отличается пар от газа?</p>
+          <p class="ml-4 mt-1">Парообразование — это превращение жидкости в пар. Пар отличается от газа тем, что его можно превратить в жидкость охлаждением при нормальном давлении, тогда как обычный газ (не пар) сжижается только при очень высоком давлении и/или очень низкой температуре.</p>
+        </div>
+        <div>
+          <p class="font-semibold">2. Какой способ парообразования называется испарением? Какие факторы влияют на его интенсивность?</p>
+          <p class="ml-4 mt-1">Испарение — это парообразование, происходящее только с поверхности жидкости при любой температуре. Интенсивность испарения зависит от: температуры, площади поверхности жидкости и наличия ветра (движения воздуха).</p>
+        </div>
+        <div>
+          <p class="font-semibold">3. Как изменяются внутренняя энергия и температура жидкости при испарении?</p>
+          <p class="ml-4 mt-1">При испарении внутренняя энергия и температура жидкости уменьшаются, так как из жидкости уходят наиболее энергичные молекулы, что снижает среднюю кинетическую энергию оставшихся молекул.</p>
+        </div>
+        <div>
+          <p class="font-semibold">4. Что такое конденсация?</p>
+          <p class="ml-4 mt-1">Конденсация — это процесс превращения пара в жидкость, сопровождающийся выделением теплоты.</p>
+        </div>
+        <div>
+          <p class="font-semibold">5. Какой пар называют насыщенным, а какой — ненасыщенным?</p>
+          <p class="ml-4 mt-1">Насыщенный пар — это пар, находящийся в динамическом равновесии со своей жидкостью (скорость испарения = скорости конденсации). Ненасыщенный пар — это пар, не находящийся в равновесии с жидкостью (испарение преобладает).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="mt-12 text-center text-gray-500 text-sm">
+      Конспект по физике | Парообразование и конденсация
+    </footer>
+  </div>
+
+  <!-- Optional: ES6+ JS (for interactivity if needed) -->
+  <script type="module">
+    // Example of ES6+ usage (currently minimal, but ready for expansion)
+    console.log('Урок загружен. Используется ES6+ модуль.');
+  </script>
+</body>
+</html>
